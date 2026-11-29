@@ -231,6 +231,8 @@ top; cocoa, raw cashew and natural rubber rank bottom.
 
 ## Licence and citation
 
-Code: free to reuse with attribution. Data remain under their original terms
-(DGCI&S, CEPII BACI under Etalab 2.0, OEC, RBI). If you use this, please cite the
-Indian Westerlies post and this repository.
+The code and the analysis in this repository are released under the
+[MIT License](LICENSE): free to use, copy, modify and distribute, with the
+copyright notice kept. Third-party data in `data/` remain under their original
+terms (DGCI&S, CEPII BACI under the Etalab Open Licence 2.0, OEC, RBI). If you use
+this work, please cite the Indian Westerlies post and this repository.
